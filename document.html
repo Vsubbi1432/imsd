@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1 id="heading"> This is a demo of document object.</h1>
+    <p id="demo"></p>
+    <div id="output"></div>
+    <button onclick="showInfo()">Show Document Info
+    </button>
+    <button id="myBtn">Try it</button>
+
+    <script>
+        function showInfo()
+        {
+            // Using document properties
+            let title=document.title;
+            let url=document.URL;
+            let lastModified = document.lastModified;
+
+            // Using document methods
+            document.getElementById("heading").style.color = "blue";
+            document.getElementById("output").innerHTML = 
+
+            "Title : " + title + "<br>" +  7
+            "URL : " + url + " <br> "+
+            "Last Modified : " + lastModified; 
+        }
+
+     document.getElementById("myBtn").addEventListener("click", displayDate);
+     function displayDate()
+     {
+        document.getElementById("demo").innerHTML = Date();
+     }
+    </script>
+</body>
+</html>

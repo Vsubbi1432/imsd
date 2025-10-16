@@ -1,0 +1,225 @@
+<html>
+  <head>
+    <title>Student Form</title>
+  </head>
+  <body>
+    <h1>STUDENT FORM</h1>
+    <form action="/submit" method="post" enctype="multipart/form-data">
+    <table border="2" style="background-color: aqua;">
+      <tr>
+        <td><label for="student_name">Student Name:</label></td>
+        <td><input type="text" id="student_name" name="student_name"></td>
+      </tr>
+
+      <tr>
+        <td><label for="age">Student Age:</label></td>
+        <td><input type="number" id="age" name="age"></td>
+      </tr>
+
+      <tr>
+        <td><label for="email">Student Email:</label></td>
+        <td><input type="email" id="email" name="email"></td>
+      </tr>
+
+      <tr>
+        <td><label for="password">Student Password:</label></td>
+        <td><input type="password" id="password" name="password"></td>
+      </tr>
+
+      <tr>
+        <td><label for="language">Student Language:</label></td>
+        <td>
+          Telugu <input type="checkbox" name="language" value="telugu">
+          English <input type="checkbox" name="language" value="english">
+          Hindi <input type="checkbox" name="language" value="hindi">
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="gender">Student gender:</label></td>
+        <td>
+          Male <input type="radio" name="Gender" value="male">
+          Female <input type="radio" name="Gender" value="female">
+          Other <input type="radio" name="Gender" value="other">
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="branch">Student Branch:</label></td>
+        <td>
+          <select name="branch" id="branch">
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="mech">MECH</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="feedback">Student Feedback:</label></td>
+        <td>
+          <textarea id="feedback" name="feedback" rows="5" cols="30">Give your feedback</textarea>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="resume">Upload Resume:</label></td>
+        <td><input type="file" id="resume" name="resume"></td>
+      </tr>
+
+      <tr>
+        <td><label for="linkedin">LinkedIn Profile Link:</label></td>
+        <td><input type="url" id="linkedin" name="linkedin" placeholder="www.linkedinprofile.in"></td>
+      </tr>
+
+      <tr>
+        <td colspan="2" style="text-align:center">
+          <input type="submit" value="Submit Form">
+        </td>
+      </tr>
+    </table>
+    </form>
+  </body>  
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        TIME TABLE
+    </title>
+</head>
+<body>
+    <h1>
+        CSE TIME TABLE
+    </h1>
+    <h2>
+        WEEK1
+    </h2>
+    <table border="2" style="color: red;background-color: blue;border-color: black;border-width: 10px;">
+        <thead>
+            <tr>
+                <th>
+                    Day
+                </th>
+                <th>
+                    9.30->10.30
+                </th>
+                <th>
+                    10.30->11.30
+                </th>
+                <th>
+                    11.30->12.30
+                </th>
+                <th>
+                    12.30->1.30
+                </th>
+                <th>
+                    1.30->2.30
+                </th>
+                <th>
+                    2.30->3.30
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    monday
+                </td>
+                <td>
+                    physics
+                </td>
+                <td>
+                    maths
+                </td>
+                <td>
+                    chemistry
+                </td>
+                <td rowspan="5" style="text-align:center;">
+                    lunch
+                </td>
+                <td rowspan="5" style="text-align: center;">
+                    pt
+                </td>
+                <td>
+                    maths
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    tuesday
+                </td>
+                <td>
+                    physics
+                </td>
+                <td>
+                    chemistry
+                </td>
+                <td>
+                    maths
+                </td>
+                <td>
+                    pse
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    wednesday
+                </td>
+                <td>
+                    maths
+                </td>
+                <td>
+                    chemistry
+                </td>
+                <td>
+                    physics
+                </td>
+                <td>
+                    pse
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    thursday
+                </td>
+                <td>
+                    chemistry
+                </td>
+                <td>
+                    math
+                </td>
+                <td>
+                    pse
+                </td>
+                <td>
+                    maths
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    friday
+                </td>
+                <td>
+                    maths
+                </td>
+                <td>
+                    chemistry
+                </td>
+                <td>
+                    physics
+                </td>
+                <td>
+                    pse
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    saturday
+                </td>
+                <td colspan="6" style="text-align: center;">
+                    holiday
+                </td>
+            </tr>
+        </thead>
+    </table>
+</body>
+</html>  

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        input,button{
+            margin: 10px;
+            display: block;
+        }
+        #output{
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>ways to make inputs in javascript</h1>
+    <label>Enter Your Name</label>
+    <input type="text" id="nameinput">
+    <button onclick="getInputFromField()">Submit Name</button>
+    <button onclick="getInputFromPrompt()">Enter Age prompt</button>
+    <form onsubmit="getInputFromForm(event)"></form>
+    <label>Enter your email</label>
+    <input type="email"id="emailInput">
+    <button type="submit">Submit Email</button>
+    <label>enter your country</label>
+    <select id="countryselesct">
+        <option value="USA">USA</option>
+        <option value="INDIA">INDIA</option>
+        <option value="JAPAN">JAPAN</option>
+        <option value="USA">AUSTRIA</option>
+    </select>
+    <button onclick="getInputFromDropdown()">submit country</button>
+    <div id="output">your output will appear here</div>
+</body>
+<script>
+    function getInputFromField(params) {
+        const name=document.getElementById("nameinput").value;
+        document.getElementById("")
+        
+    }
+</script>
+</html>
